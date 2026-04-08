@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Private AI Chat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <!-- Sidebar / Header -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-dot"></span>
+        <span class="logo-text">PrivateAI</span>
+      </div>
+      <p class="tagline">Your personal<br/><em>intelligence layer</em></p>
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span class="status-text">Connected to Groq</span>
+      </div>
+    </aside>
+
+    <!-- Main chat area -->
+    <main class="chat-container">
+      <div class="chat-header">
+        <h1>New Conversation</h1>
+        <button class="clear-btn" id="clearBtn" title="Clear chat">✕ Clear</button>
+      </div>
+
+      <!-- Messages window -->
+      <div class="messages" id="messages">
+        <div class="welcome-msg">
+          <p>👋 Hello! I'm your AI assistant. Ask me anything.</p>
+        </div>
+      </div>
+
+      <!-- Input area -->
+      <div class="input-area">
+        <textarea
+          id="userInput"
+          placeholder="Type your message..."
+          rows="1"
+          maxlength="2000"
+        ></textarea>
+        <button id="sendBtn">Send →</button>
+      </div>
+      <p class="char-count" id="charCount">0 / 2000</p>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
